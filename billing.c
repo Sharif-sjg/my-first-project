@@ -212,7 +212,7 @@ void delete_menu_item() {
     
     for(int i = 0; i < menu_count; i++) {
         if(menu[i].id == id) {
-            // Shift all items after this one
+            
             for(int j = i; j < menu_count - 1; j++) {
                 menu[j] = menu[j + 1];
             }
